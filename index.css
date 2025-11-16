@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Titillium Web", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    max-width: 500px;
+    min-width: 300px;
+    margin: 0 auto;
+    background: #482a9b;
+    background: linear-gradient(2deg,rgba(72, 42, 155, 1) 0%, rgba(152, 87, 199, 1) 50%, rgba(152, 87, 199, 1) 100%);
+}
+
+.container {
+    background-color: rgba(226, 209, 226, 0.774);
+    padding: 15px 15px;
+    width: 100%;
+    border-radius: 8px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #b65de6;
+    text-align: left;
+    font-family: "Stack Sans Notch", sans-serif;
+}
+
+.input-form{
+    width: 100%;
+    display: flex;
+    background-color: #dea1cb;
+    border-radius: 25px;
+}
+
+input{
+    flex: 1;
+    border: none;
+    margin-left: 15px;
+    outline: none;
+    background-color: #dea1cb;
+    font-size: 14px;
+}
+
+input:active, input:focus{
+    outline: none;
+    border: none;
+}
+
+#addTaskButton{
+    padding: 10px 25px;
+    border: none;
+    background-color: #e72ead;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+h2{
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.task-container{
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.task {
+    list-style-type: none;
+    width: 100%;
+    display: flex;
+    background-color: #9684c7b6;
+    border-radius: 5px;
+    align-items: center;
+    padding: 0 10px;
+    margin-top: 5px;
+}
+
+.task p {
+    flex: 1;
+    padding: 8px 0px;
+    font-size: 14px;
+    font-family: "Titillium Web", sans-serif;
+}
+
+.task button{
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 6px;
+}
+
+i{
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+i:hover{
+    color: #dea1cb;
+}
